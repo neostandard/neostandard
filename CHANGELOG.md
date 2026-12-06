@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.14.2](https://github.com/neostandard/neostandard/compare/v0.14.1...v0.14.2) (2026-12-06)
+
+
+### 🌟 Features
+
+* **deps:** update dependency globals to ^17.13.0 ([#396](https://github.com/neostandard/neostandard/issues/396)) ([ef17bac](https://github.com/neostandard/neostandard/commit/ef17baca252e1af8add3b992c98d6f261c42e769))
+
+
+### 🩹 Fixes
+
+* CLI flag definitions for peowly 2 ([#422](https://github.com/neostandard/neostandard/issues/422)) ([31be093](https://github.com/neostandard/neostandard/commit/31be0936a059e639d757d3da42d10574f44f6001))
+* **deps:** update dependency globals to ^17.14.0 ([#419](https://github.com/neostandard/neostandard/issues/419)) ([142d4fd](https://github.com/neostandard/neostandard/commit/142d4fd3b19025224d37d2ac76ef793276a4ed62))
+
 ## [0.14.1](https://github.com/neostandard/neostandard/compare/v0.14.0...v0.14.1) (2026-10-09)
 
 
