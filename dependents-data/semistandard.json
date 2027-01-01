@@ -1,1 +1,18 @@
-[]
+[
+  "Foo-Foo-MQ/foo-foo-mq",
+  "Xcential-Corporation/XSLTjs",
+  "achingbrain/chai-bites",
+  "arobson/rabbot",
+  "calvinmetcalf/shapefile-js",
+  "compwright/namecase",
+  "estools/espurify",
+  "fragaria/address-formatter",
+  "inolen/bit-buffer",
+  "istex/istex-exchange",
+  "lovell/limax",
+  "martin-doyle/node-red-contrib-aedes",
+  "mrak/stubby4node",
+  "onigoetz/postcss-lightningcss",
+  "recursivefunk/good-env",
+  "wesleytodd/create-package-json"
+]
